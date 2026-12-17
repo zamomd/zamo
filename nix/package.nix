@@ -76,7 +76,7 @@ buildGo127Module {
     preBuild = "";
   };
   # `just nix-hashes` refreshes it after go.mod or go.sum changes.
-  vendorHash = "sha256-D4icEZB+Rn9ZQ4eXHQoG7aG3unYSY6Yo2QIbFEhmeoA=";
+  vendorHash = "sha256-vQCX539lEkUCjnLnage6/RO+v8xwg3l9V7u0TUAmU8U=";
 
   tags = [ "production" ];
   ldflags = [
